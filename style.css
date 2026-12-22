@@ -1,0 +1,31 @@
+@font-face{font-family:'Baloo 2';font-weight:800;font-display:swap;src:url(fonts/baloo-2-latin-800-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Baloo 2';font-weight:800;font-display:swap;src:url(fonts/baloo-2-latin-ext-800-normal.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB}
+@font-face{font-family:'Nunito';font-weight:500;font-display:swap;src:url(fonts/nunito-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Nunito';font-weight:500;font-display:swap;src:url(fonts/nunito-latin-ext-500-normal.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB}
+@font-face{font-family:'Nunito';font-weight:700;font-display:swap;src:url(fonts/nunito-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Nunito';font-weight:700;font-display:swap;src:url(fonts/nunito-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB}
+
+:root{color-scheme:light;--ink:#4b3a68;--soft:#6a5a86;--violet:#7d64b8;--paper:#fff9ea;--peach:#ffe0d2;--peach2:#f8c4b2;--mint:#d9efe3;--lilac:#dccff3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--peach);color:var(--ink);font:500 17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Baloo 2',ui-rounded,system-ui,sans-serif;font-weight:800;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0}a{color:var(--violet);font-weight:700}
+:focus-visible{outline:3px solid var(--violet);outline-offset:3px;border-radius:8px}
+.wrap{width:min(1120px,100% - 40px);margin:auto}
+/* one language at a time; English without script */
+html:not([lang=tr]) [data-l=tr],html[lang=tr] [data-l=en]{display:none!important}
+
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0}
+.logo{display:flex;align-items:center;gap:10px;font:800 24px/1 'Baloo 2',sans-serif;color:var(--ink);text-decoration:none}
+.logo img{width:42px;height:42px;flex:none}
+.top nav{display:flex;align-items:center;gap:20px}
+.top nav a{color:var(--ink);text-decoration:none;padding:10px 0}
+.top nav a:hover{text-decoration:underline}
+#lang{font:700 16px/1 Nunito,sans-serif;color:var(--ink);background:#fff;border:0;border-radius:99px;min-width:48px;height:44px;padding:0 14px;cursor:pointer}
+
+footer{background:var(--ink);color:#fff}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;padding:26px 0}
+footer a{color:#fff}
+@media(max-width:560px){.logo{font-size:20px}.top nav{gap:12px}.hide-s{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
